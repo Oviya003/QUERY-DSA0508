@@ -1,0 +1,11 @@
+import pandas as pd
+
+# Data based on department table [cite: 3-39]
+data = {'DEPARTMENT_ID': [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 
+                          120, 130, 140, 150, 160, 170, 180, 190, 200, 
+                          210, 220, 230, 240, 250, 260, 270]}
+df = pd.DataFrame(data)
+
+distinct_dept_ids = df['DEPARTMENT_ID'].unique()
+print("Distinct Department IDs:")
+print(distinct_dept_ids)
